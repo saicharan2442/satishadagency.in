@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satish Agency — Premium School Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Preload hero images to speed up first paint -->
+    <link rel="preload" as="image" href="gallary/11.png">
+    <link rel="preload" as="image" href="gallary/22.png">
+</head>
+<body>
+
+    <!-- Animated Background Blobs -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="navbar glass" id="navbar">
+        <a href="#home" class="logo">
+            <div class="logo-icon">S</div>
+            <div class="logo-text">
+                <span>Satish</span>
+                <small>AGENCY</small>
+            </div>
+        </a>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#products" class="nav-link">Products</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li><a href="https://con.satishadagency.in" class="nav-link">Production</a></li>
+        </ul>
+
+        <a href="#contact" class="btn-glass">Get Quote →</a>
+
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- ============ HERO SECTION (SIMPLIFIED) ============ -->
+    <section class="hero" id="home">
+        <img src="gallary/22.png" alt="Products" class="hero-img hero-bottom" loading="eager" decoding="async">
+        <img src="gallary/11.png" alt="Satish Agency" class="hero-img hero-top" id="topLayer" loading="eager" decoding="async" fetchpriority="high">
+
+        <!-- Minimal overlay - just hint text -->
+        <div class="hero-hint">
+            <span class="pulse-dot"></span>
+            <span>Move your cursor to explore</span>
+        </div>
+    </section>
+
+    <!-- ============ HERO INFO STRIP (Below hero, no overlap) ============ -->
+    <section class="hero-info">
+        <div class="container">
+            <div class="hero-info-wrap">
+                <div class="hero-info-left">
+                    <span class="section-badge glass">
+                        <span class="badge-dot"></span> PREMIUM SCHOOL SUPPLIES
+                    </span>
+                    <h1 class="hero-title">
+                        Everything Your School <span class="gradient-text">Needs</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Quality Products • Perfect Fit • Trusted Service
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#products" class="btn-primary">
+                            Explore Products
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn-secondary glass">Contact Us</a>
+                    </div>
+                </div>
+                <div class="hero-info-right">
+                    <div class="feature-pill glass">
+                        <div class="pill-icon gradient-purple">✓</div>
+                        <div>
+                            <h4>Best Quality</h4>
+                            <p>Premium materials</p>
+                        </div>
+                    </div>
+                    <div class="feature-pill glass">
+                        <div class="pill-icon gradient-gold">₹</div>
+                        <div>
+                            <h4>Best Price</h4>
+                            <p>Competitive rates</p>
+                        </div>
+                    </div>
+                    <div class="feature-pill glass">
+                        <div class="pill-icon gradient-pink">⚡</div>
+                        <div>
+                            <h4>Fast Delivery</h4>
+                            <p>On-time service</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-badge glass">WHY CHOOSE US</span>
+                <h2 class="section-title">
+                    Trusted by <span class="gradient-text">500+ Schools</span>
+                </h2>
+                <p class="section-desc">
+                    We support your school's pride with premium quality, fair pricing, and reliable service.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <div class="glass-card about-card">
+                    <div class="card-icon-wrap gradient-purple">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                        </svg>
+                    </div>
+                    <h3>Best Quality</h3>
+                    <p>Premium materials with rigorous quality checks on every product.</p>
+                </div>
+
+                <div class="glass-card about-card">
+                    <div class="card-icon-wrap gradient-gold">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+                        </svg>
+                    </div>
+                    <h3>Reasonable Price</h3>
+                    <p>Competitive pricing without compromising on quality standards.</p>
+                </div>
+
+                <div class="glass-card about-card">
+                    <div class="card-icon-wrap gradient-blue">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M1 3h15v13H1zM16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+                        </svg>
+                    </div>
+                    <h3>On-Time Delivery</h3>
+                    <p>Reliable delivery ensuring your school runs smoothly.</p>
+                </div>
+
+                <div class="glass-card about-card">
+                    <div class="card-icon-wrap gradient-pink">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                        </svg>
+                    </div>
+                    <h3>Customized Orders</h3>
+                    <p>Tailor-made solutions with your school's logo and colors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ STATS SECTION ============ -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="glass-card stats-wrap">
+                <div class="stat">
+                    <div class="stat-value">
+                        <span class="stat-num" data-count="500">0</span>
+                        <span class="stat-plus">+</span>
+                    </div>
+                    <p>Schools Served</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <div class="stat-value">
+                        <span class="stat-num" data-count="50">0</span>
+                        <span class="stat-plus">+</span>
+                    </div>
+                    <p>Product Types</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <div class="stat-value">
+                        <span class="stat-num" data-count="10">0</span>
+                        <span class="stat-plus">+</span>
+                    </div>
+                    <p>Years of Trust</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <div class="stat-value">
+                        <span class="stat-num" data-count="100">0</span>
+                        <span class="stat-plus">%</span>
+                    </div>
+                    <p>Quality Assured</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PRODUCTS SECTION ============ -->
+    <section class="section" id="products">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-badge glass">OUR PRODUCTS</span>
+                <h2 class="section-title">
+                    Complete <span class="gradient-text">A to Z</span> Solutions
+                </h2>
+                <p class="section-desc">
+                    From uniforms to accessories, everything your school needs.
+                </p>
+            </div>
+
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="uniform">Uniforms</button>
+                <button class="filter-tab" data-filter="accessory">Accessories</button>
+                <button class="filter-tab" data-filter="bag">Bags</button>
+                <button class="filter-tab" data-filter="award">Awards</button>
+                <button class="filter-tab" data-filter="design">Design</button>
+            </div>
+
+            <div class="products-grid" id="productGrid">
+                <div class="product-card glass-card" data-category="accessory">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/id card.jpeg" alt="ID Cards" onerror="this.parentElement.innerHTML='<span class=emoji>🪪</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>ID Cards</h4>
+                        <span class="product-tag">Accessory</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="accessory">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/belts.jpeg" alt="Belts" onerror="this.parentElement.innerHTML='<span class=emoji>🔗</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Belts</h4>
+                        <span class="product-tag">Accessory</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="uniform">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/t-shirts.jpeg" alt="T-Shirts" onerror="this.parentElement.innerHTML='<span class=emoji>👕</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>T-Shirts</h4>
+                        <span class="product-tag">Uniform</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="accessory">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/shields.png" alt="Shields" onerror="this.parentElement.innerHTML='<span class=emoji>🛡️</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Shields</h4>
+                        <span class="product-tag">Accessory</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="accessory">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/ties.png" alt="Ties" onerror="this.parentElement.innerHTML='<span class=emoji>👔</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Ties</h4>
+                        <span class="product-tag">Accessory</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="uniform">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/uniforms.png" alt="Uniforms" onerror="this.parentElement.innerHTML='<span class=emoji>🎓</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>College Uniforms</h4>
+                        <span class="product-tag">Uniform</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="uniform">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=300&h=300&fit=crop" alt="Sports" onerror="this.parentElement.innerHTML='<span class=emoji>⚽</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Sports Dresses</h4>
+                        <span class="product-tag">Uniform</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="bag">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/bag.jpeg" alt="School Bags" onerror="this.parentElement.innerHTML='<span class=emoji>🎒</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>School Bags</h4>
+                        <span class="product-tag">Bag</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="bag">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/bags.jpeg" alt="Lunch Bags" onerror="this.parentElement.innerHTML='<span class=emoji>🍱</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Lunch Bags</h4>
+                        <span class="product-tag">Bag</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="bag">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/bottles.jpeg" alt="Bottles" onerror="this.parentElement.innerHTML='<span class=emoji>🍶</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Water Bottles</h4>
+                        <span class="product-tag">Bag</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="award">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/trophies.jpeg" alt="Trophies" onerror="this.parentElement.innerHTML='<span class=emoji>🏆</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Trophies</h4>
+                        <span class="product-tag">Award</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="award">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/medal.png" alt="Medals" onerror="this.parentElement.innerHTML='<span class=emoji>🥇</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Medals</h4>
+                        <span class="product-tag">Award</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="design">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/lightboards.jpeg" alt="LED Boards" onerror="this.parentElement.innerHTML='<span class=emoji>💡</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Lighting Boards</h4>
+                        <span class="product-tag">Design</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="design">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/printedbottles.jpeg" alt="Printed Bottles" onerror="this.parentElement.innerHTML='<span class=emoji>🎨</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Printed Bottles</h4>
+                        <span class="product-tag">Design</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="uniform">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/cts.jpeg" alt="Cultural" onerror="this.parentElement.innerHTML='<span class=emoji>👚</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Cultural Tees</h4>
+                        <span class="product-tag">Uniform</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="design">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/pamphlets.jpeg" alt="Pamphlets" onerror="this.parentElement.innerHTML='<span class=emoji>📄</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Pamphlets</h4>
+                        <span class="product-tag">Design</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card" data-category="design">
+                    <div class="product-img">
+                        <img loading="lazy" decoding="async" src="gallary/flex.jpeg" alt="Flex" onerror="this.parentElement.innerHTML='<span class=emoji>🚩</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>Flex Designs</h4>
+                        <span class="product-tag">Design</span>
+                    </div>
+                </div>
+
+                <div class="product-card glass-card featured" data-category="all">
+                    <div class="product-img gradient-gold-full">
+                        <img loading="lazy" decoding="async" src="gallary/all.jpeg" alt="Flex" onerror="this.parentElement.innerHTML='<span class=emoji>📚</span>'">
+                    </div>
+                    <div class="product-info">
+                        <h4>All Solutions</h4>
+                        <span class="product-tag">Featured</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ GALLERY SECTION ============ -->
+    <section class="section" id="gallery">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-badge glass">GALLERY</span>
+                <h2 class="section-title">
+                    Our Work <span class="gradient-text">Speaks</span>
+                </h2>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item glass-card">
+                    <div class="gallery-img">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500&h=400&fit=crop" alt="Uniforms" onerror="this.style.display='none'">
+                    </div>
+                    <div class="gallery-info">
+                        <span class="gallery-tag">Uniforms</span>
+                        <h3>Complete Sets</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item glass-card">
+                    <div class="gallery-img">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=500&h=400&fit=crop" alt="Sports" onerror="this.style.display='none'">
+                    </div>
+                    <div class="gallery-info">
+                        <span class="gallery-tag">Sports</span>
+                        <h3>Athletic Wear</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item glass-card">
+                    <div class="gallery-img">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=500&h=400&fit=crop" alt="Awards" onerror="this.style.display='none'">
+                    </div>
+                    <div class="gallery-info">
+                        <span class="gallery-tag">Awards</span>
+                        <h3>Trophies & Medals</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item glass-card">
+                    <div class="gallery-img">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=400&fit=crop" alt="Bags" onerror="this.style.display='none'">
+                    </div>
+                    <div class="gallery-info">
+                        <span class="gallery-tag">Bags</span>
+                        <h3>School Bags</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item glass-card">
+                    <div class="gallery-img">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=500&h=400&fit=crop" alt="Design" onerror="this.style.display='none'">
+                    </div>
+                    <div class="gallery-info">
+                        <span class="gallery-tag">Branding</span>
+                        <h3>LED Signage</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item glass-card">
+                    <div class="gallery-img">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&h=400&fit=crop" alt="Bottles" onerror="this.style.display='none'">
+                    </div>
+                    <div class="gallery-info">
+                        <span class="gallery-tag">Custom</span>
+                        <h3>Printed Bottles</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CTA STRIP ============ -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="glass-card cta-card">
+                <div>
+                    <span class="section-badge glass">GET STARTED</span>
+                    <h2>Ready to <span class="gradient-text">Elevate</span> Your School?</h2>
+                    <p>Get personalized quotes and quick delivery.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="#contact" class="btn-primary">
+                        Contact Now
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </a>
+                    <a href="tel:+919493857237" class="btn-secondary glass">📞 Call Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-badge glass">CONTACT</span>
+                <h2 class="section-title">
+                    Let's <span class="gradient-text">Connect</span>
+                </h2>
+                <p class="section-desc">
+                    Fill the form and we'll continue on WhatsApp.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="glass-card info-card">
+                        <div class="info-icon gradient-blue">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="white" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <a href="tel:+919493857237">+91 9493857237</a>
+                            <a href="tel:+918331807938">+91 8331807938</a>
+                        </div>
+                    </div>
+
+                    <div class="glass-card info-card">
+                        <div class="info-icon gradient-purple">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="white" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <a href="mailto:noolusatish16@gmail.com">noolusatish16@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="glass-card info-card">
+                        <div class="info-icon gradient-pink">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="white" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>Address</h4>
+                            <p>Goddupalem Village,<br>Vizianagaram District, AP</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card info-card">
+                        <div class="info-icon gradient-gold">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="white" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>Business Hours</h4>
+                            <p>Mon-Sat: 9 AM - 7 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card contact-form-card">
+                    <div class="form-header">
+                        <h3>Send Us a Message</h3>
+                        <p>We'll respond on WhatsApp instantly</p>
+                    </div>
+
+                    <form id="contactForm" onsubmit="sendToWhatsApp(event)">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label>Full Name *</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-field">
+                                <label>Phone *</label>
+                                <input type="tel" id="phone" required placeholder="+91 XXXXX">
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label>School / Organization</label>
+                            <input type="text" id="school" placeholder="Your school name">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label>Product *</label>
+                                <select id="product" required>
+                                    <option value="">Select product</option>
+                                    <option>ID Cards</option>
+                                    <option>Belts</option>
+                                    <option>T-Shirts</option>
+                                    <option>Shields</option>
+                                    <option>Ties</option>
+                                    <option>School Uniforms</option>
+                                    <option>Sports Dresses</option>
+                                    <option>School Bags</option>
+                                    <option>Lunch Bags</option>
+                                    <option>Water Bottles</option>
+                                    <option>Medals & Trophies</option>
+                                    <option>Lighting Boards</option>
+                                    <option>Cultural T-Shirts</option>
+                                    <option>Pamphlet Designs</option>
+                                    <option>Flex Designs</option>
+                                    <option>All Requirements</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <label>Quantity</label>
+                                <input type="number" id="quantity" placeholder="e.g. 100">
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label>Message</label>
+                            <textarea id="message" rows="3" placeholder="Describe your requirements..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-submit" id="submitBtn">
+                            <span class="btn-text">
+                                Send via WhatsApp
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </span>
+                            <span class="btn-loading">Sending...</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="glass-card footer-card">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <a href="#home" class="logo">
+                            <div class="logo-icon">S</div>
+                            <div class="logo-text">
+                                <span>Satish</span>
+                                <small>AGENCY</small>
+                            </div>
+                        </a>
+                        <p>Your trusted partner for all school requirements.</p>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#products">Products</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <a href="tel:+919493857237">📞 +91 9493857237</a>
+                        <a href="mailto:noolusatish16@gmail.com">✉️ noolusatish16@gmail.com</a>
+                        <p>📍 Goddupalem, Vizianagaram</p>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>© 2024 <span class="gradient-text">Satish Agency</span>. All Rights Reserved.</p>
+                    <p class="tagline">Thank you for trusting us ✨</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919493857237" target="_blank" class="float-wa">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="white">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <button class="back-to-top glass" id="backToTop">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+    </button>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
